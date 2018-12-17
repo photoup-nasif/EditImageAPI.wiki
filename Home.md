@@ -1,1 +1,1 @@
-Welcome to the EditImageAPI wiki!
+![photoup logo](https://i.imgur.com/f3NzhHg.png)
